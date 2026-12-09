@@ -141657,6 +141657,7 @@
    "C21T",
    "G24A",
    "T25G",
+   "A30G",
    "C241T",
    "T670G",
    "C897A",
@@ -141870,8 +141871,7 @@
    "S:E1150D"
   ],
   "nucDeletions": [
-   "30-44",
-   "48",
+   "32-48",
    "11288-11296",
    "21633-21641",
    "21765-21770",
@@ -141903,14 +141903,14 @@
   "nucSubstitutionsNew": [
    "G24A",
    "T25G",
+   "A30G",
    "G22599C"
   ],
   "aaSubstitutionsNew": [
    "S:R346T"
   ],
   "nucDeletionsNew": [
-   "30-44",
-   "48"
+   "32-48"
   ],
   "aaDeletionsNew": [],
   "nucSubstitutionsReverted": [
@@ -484179,7 +484179,7 @@
    "21765-21770",
    "28362-28370",
    "29734-29759",
-   "29864-29868"
+   "29862-29867"
   ],
   "aaDeletions": [
    "N:E31-",
@@ -484208,7 +484208,7 @@
    "ORF6:D6G"
   ],
   "nucDeletionsNew": [
-   "29864-29868"
+   "29862-29867"
   ],
   "aaDeletionsNew": [],
   "nucSubstitutionsReverted": [
@@ -976859,7 +976859,7 @@
    "C23423T",
    "C23525T",
    "T23599G",
-   "C23604A",
+   "C23604G",
    "C23854A",
    "G23948T",
    "T24377C",
@@ -976991,7 +976991,7 @@
    "S:P621S",
    "S:H655Y",
    "S:N679K",
-   "S:P681H",
+   "S:P681R",
    "S:N764K",
    "S:D796Y",
    "S:S939L",
@@ -977030,21 +977030,16 @@
   ],
   "nucSubstitutionsNew": [
    "C8240T",
-   "C23604A",
    "T24377C"
   ],
   "aaSubstitutionsNew": [
    "ORF1a:H2659Y",
-   "S:P681H",
    "S:S939L"
   ],
   "nucDeletionsNew": [],
   "aaDeletionsNew": [],
-  "nucSubstitutionsReverted": [
-   "C23604G"
-  ],
+  "nucSubstitutionsReverted": [],
   "aaSubstitutionsReverted": [
-   "S:P681R",
    "S:S939F"
   ],
   "nucDeletionsReverted": [],
