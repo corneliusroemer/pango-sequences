@@ -141657,6 +141657,7 @@
    "C21T",
    "G24A",
    "T25G",
+   "A30G",
    "C241T",
    "T670G",
    "C897A",
@@ -141870,8 +141871,7 @@
    "S:E1150D"
   ],
   "nucDeletions": [
-   "30-44",
-   "48",
+   "32-48",
    "11288-11296",
    "21633-21641",
    "21765-21770",
@@ -141903,14 +141903,14 @@
   "nucSubstitutionsNew": [
    "G24A",
    "T25G",
+   "A30G",
    "G22599C"
   ],
   "aaSubstitutionsNew": [
    "S:R346T"
   ],
   "nucDeletionsNew": [
-   "30-44",
-   "48"
+   "32-48"
   ],
   "aaDeletionsNew": [],
   "nucSubstitutionsReverted": [
@@ -488730,7 +488730,7 @@
    "21765-21770",
    "28362-28370",
    "29734-29759",
-   "29862-29867"
+   "29864-29868"
   ],
   "aaDeletions": [
    "N:E31-",
@@ -488759,7 +488759,7 @@
    "ORF6:D6G"
   ],
   "nucDeletionsNew": [
-   "29862-29867"
+   "29864-29868"
   ],
   "aaDeletionsNew": [],
   "nucSubstitutionsReverted": [
@@ -921938,7 +921938,7 @@
    "T22032C",
    "C22033A",
    "A22034G",
-   "T22200G",
+   "T22200A",
    "C22208T",
    "C22295A",
    "C22353A",
@@ -922057,7 +922057,7 @@
    "S:F157S",
    "S:R158G",
    "S:L212I",
-   "S:V213G",
+   "S:V213E",
    "S:L216F",
    "S:H245N",
    "S:A264D",
@@ -922135,16 +922135,22 @@
   "nucSubstitutionsNew": [
    "G11596A",
    "C18664T",
+   "T22200A",
    "G22599C",
    "C29762T"
   ],
   "aaSubstitutionsNew": [
+   "S:V213E",
    "S:R346T"
   ],
   "nucDeletionsNew": [],
   "aaDeletionsNew": [],
-  "nucSubstitutionsReverted": [],
-  "aaSubstitutionsReverted": [],
+  "nucSubstitutionsReverted": [
+   "T22200G"
+  ],
+  "aaSubstitutionsReverted": [
+   "S:V213G"
+  ],
   "nucDeletionsReverted": [],
   "aaDeletionsReverted": [],
   "frameShifts": [
@@ -922404,18 +922410,22 @@
   "nucSubstitutionsNew": [
    "C1267T",
    "C7528T",
-   "A22107G"
+   "A22107G",
+   "T22200G"
   ],
   "aaSubstitutionsNew": [
-   "S:K182R"
+   "S:K182R",
+   "S:V213G"
   ],
   "nucDeletionsNew": [],
   "aaDeletionsNew": [],
   "nucSubstitutionsReverted": [
    "C18664T",
+   "T22200A",
    "A22786C"
   ],
   "aaSubstitutionsReverted": [
+   "S:V213E",
    "S:R408S"
   ],
   "nucDeletionsReverted": [],
@@ -922676,21 +922686,15 @@
    "S:V483-"
   ],
   "nucSubstitutionsNew": [
-   "T22200A",
    "T22928C"
   ],
   "aaSubstitutionsNew": [
-   "S:V213E",
    "S:F456L"
   ],
   "nucDeletionsNew": [],
   "aaDeletionsNew": [],
-  "nucSubstitutionsReverted": [
-   "T22200G"
-  ],
-  "aaSubstitutionsReverted": [
-   "S:V213G"
-  ],
+  "nucSubstitutionsReverted": [],
+  "aaSubstitutionsReverted": [],
   "nucDeletionsReverted": [],
   "aaDeletionsReverted": [],
   "frameShifts": [
@@ -981409,7 +981413,7 @@
    "C23423T",
    "C23525T",
    "T23599G",
-   "C23604G",
+   "C23604A",
    "C23854A",
    "G23948T",
    "T24377C",
@@ -981541,7 +981545,7 @@
    "S:P621S",
    "S:H655Y",
    "S:N679K",
-   "S:P681R",
+   "S:P681H",
    "S:N764K",
    "S:D796Y",
    "S:S939L",
@@ -981580,16 +981584,21 @@
   ],
   "nucSubstitutionsNew": [
    "C8240T",
+   "C23604A",
    "T24377C"
   ],
   "aaSubstitutionsNew": [
    "ORF1a:H2659Y",
+   "S:P681H",
    "S:S939L"
   ],
   "nucDeletionsNew": [],
   "aaDeletionsNew": [],
-  "nucSubstitutionsReverted": [],
+  "nucSubstitutionsReverted": [
+   "C23604G"
+  ],
   "aaSubstitutionsReverted": [
+   "S:P681R",
    "S:S939F"
   ],
   "nucDeletionsReverted": [],
@@ -995041,65 +995050,7 @@
    "ORF9b:I5T",
    "ORF9b:P10S",
    "ORF9b:S50L",
-   "S:T19I"
-  ],
-  "nucDeletions": [
-   "11288-11296",
-   "21634-21641",
-   "21765-21770",
-   "21992-21994",
-   "22194-22196",
-   "23009-23011",
-   "28362-28370",
-   "29734-29759"
-  ],
-  "aaDeletions": [
-   "N:E31-",
-   "N:R32-",
-   "N:S33-",
-   "ORF1a:S3675-",
-   "ORF1a:G3676-",
-   "ORF1a:F3677-",
-   "ORF9b:E27-",
-   "ORF9b:N28-",
-   "ORF9b:A29-",
-   "S:R21-",
-   "S:T22-",
-   "S:Q23-",
-   "S:L24-",
-   "S:P25-",
-   "S:P26-",
-   "S:A27-"
-  ],
-  "nucSubstitutionsNew": [
-   "G1495T",
-   "C2037T",
-   "C3140T",
-   "G3153A",
-   "T4654G",
-   "C5284T",
-   "A17856G",
-   "T21610C",
-   "T22896C"
-  ],
-  "aaSubstitutionsNew": [
-   "ORF1a:A591V",
-   "ORF1a:P959S",
-   "ORF1a:G963D"
-  ],
-  "nucDeletionsNew": [
-   "21634-21641"
-  ],
-  "aaDeletionsNew": [
-   "S:R21-",
-   "S:T22-",
-   "S:Q23-",
-   "S:A27-"
-  ],
-  "nucSubstitutionsReverted": [
-   "T22896A"
-  ],
-  "aaSubstitutionsReverted": [
+   "S:T19I",
    "S:R21T",
    "S:T22N",
    "S:A27S",
@@ -995130,7 +995081,7 @@
    "S:D420N",
    "S:A435S",
    "S:N440K",
-   "S:V445H",
+   "S:V445P",
    "S:G446S",
    "S:N450D",
    "S:L452W",
@@ -995160,18 +995111,64 @@
    "S:N969K",
    "S:P1143L"
   ],
-  "nucDeletionsReverted": [
-   "21633-21641"
+  "nucDeletions": [
+   "11288-11296",
+   "21633-21641",
+   "21765-21770",
+   "21992-21994",
+   "22194-22196",
+   "23009-23011",
+   "28362-28370",
+   "29734-29759"
   ],
-  "aaDeletionsReverted": [
+  "aaDeletions": [
+   "N:E31-",
+   "N:R32-",
+   "N:S33-",
+   "ORF1a:S3675-",
+   "ORF1a:G3676-",
+   "ORF1a:F3677-",
+   "ORF9b:E27-",
+   "ORF9b:N28-",
+   "ORF9b:A29-",
+   "S:L24-",
+   "S:P25-",
+   "S:P26-",
    "S:H69-",
    "S:V70-",
    "S:Y144-",
    "S:N211-",
    "S:V483-"
   ],
+  "nucSubstitutionsNew": [
+   "G1495T",
+   "C2037T",
+   "C3140T",
+   "G3153A",
+   "T4654G",
+   "C5284T",
+   "A17856G",
+   "T21610C",
+   "T22896C"
+  ],
+  "aaSubstitutionsNew": [
+   "ORF1a:A591V",
+   "ORF1a:P959S",
+   "ORF1a:G963D",
+   "S:V445P"
+  ],
+  "nucDeletionsNew": [],
+  "aaDeletionsNew": [],
+  "nucSubstitutionsReverted": [
+   "T22896A"
+  ],
+  "aaSubstitutionsReverted": [
+   "S:V445H"
+  ],
+  "nucDeletionsReverted": [],
+  "aaDeletionsReverted": [],
   "frameShifts": [
-   "S:28-1274"
+   ""
   ],
   "designationDate": "2026-12-17"
  },
